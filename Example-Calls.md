@@ -40,7 +40,7 @@ A wildcard filters records to only include those with a last_name that begins wi
 ### /v1/users/?last_name=Watson||Watkins
 Search for multiple values in the same field by concatenating search values with a double pipe as in...||.
 
-### /v1/users?with=
+### /v1/users?with=addresses
 Side load related tables.  The API supports side loading one or more specific tables seperated by commas.  
 
-Since each end point can be configured to auto sideload some or all related tables.  The API will sideload all tables with the value **"all"** and will not sideload any tables with the value **"none"**.  
+Since each end point can be configured to auto sideload some or all related tables.  The API will sideload all tables with the value **"all"** and will not sideload any tables with the value **"none"**.
