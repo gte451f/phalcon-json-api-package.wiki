@@ -47,5 +47,8 @@ Since each end point can be configured to auto sideload some or all related tabl
 
 
 ### /v1/users?age=%3E80  or /v1/users?age=%3C21
-User comparison operators such as > or <.  Possible supported operators are, **>, >=, <=, <**.  These characters should URL encoded as described [here](http://www.w3schools.com/tags/ref_urlencode.asp).
+User comparison operators such as > or <.  Possible supported operators are:  
+**>, >=, <=, <**
+
+These characters should URL encoded as described [here](http://www.w3schools.com/tags/ref_urlencode.asp).  
 ie. /v1/users?age=<21 becomes /v1/users?age=%3C21
