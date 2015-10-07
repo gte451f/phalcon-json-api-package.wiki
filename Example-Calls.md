@@ -50,5 +50,5 @@ Since each end point can be configured to auto sideload some or all related tabl
 User comparison operators such as > or <.  Possible supported operators are:  
 **>, >=, <=, <**
 
-These characters should URL encoded as described [here](http://www.w3schools.com/tags/ref_urlencode.asp).  
+These characters should be URL encoded as described [here](http://www.w3schools.com/tags/ref_urlencode.asp).  
 ie. /v1/users?age=<21 becomes /v1/users?age=%3C21
