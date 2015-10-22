@@ -45,6 +45,8 @@ Side load related tables.  The API supports side loading one or more specific ta
 
 Since each end point can be configured to auto sideload some or all related tables.  The API will sideload all tables with the value **"all"** and will not sideload any tables with the value **"none"**.
 
+### /v1/addresses?with=users&users:last_name=Watson
+The API supports searches against columns in a joined table.  In this case, only return address records where the user's last_name field equals "Watson".
 
 ### /v1/users?age=%3E80  or /v1/users?age=%3C21
 User comparison operators such as > or <.  Possible supported operators are:  
