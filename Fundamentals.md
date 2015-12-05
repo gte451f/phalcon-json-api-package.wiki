@@ -10,6 +10,8 @@ A model is a normal Phalcon object that you are probably already familiar with. 
 
 A Model is a camel cased table name, which should be plural. IE.   MyTablesNames
 
+[Read More About Models](https://github.com/gte451f/phalcon-json-api-package/wiki/More-About-Models)
+
 ### Entities
 An entity is a custom construct of the API.  It acts as a layer of abstraction that sits between a controller and a model.  The job of an entity is to contain high level business logic that coordinates among models for CRUD operations.  The Entity delegates most the respectability of parsing incoming read requests to the searchHelper.
 
