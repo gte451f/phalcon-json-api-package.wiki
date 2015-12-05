@@ -53,32 +53,5 @@ The API supports additional CRUD behavior to work with this type of relationship
 - Merge parent table columns into the child end point as if these fields are part of the child end point.
 - Save a merged object to the API and the server will cascade a save operation to the parent model before attempting to save the child record.
 
-Consider the following model example:
+[Read more about parent tables here.](https://github.com/gte451f/phalcon-json-api-package/wiki/More-About-Models)
 
-```
-<?php
-namespace PhalconRest\Models;
-
-class Customers extends \PhalconRest\API\BaseModel
-{
-    ...
-
-    /**
-     * this model's parent model name
-     *
-     * @var string
-     */
-    public static $parentModel = 'Users';
-
-    public function initialize()
-    {
-        parent::initialize();
-
-        $this->hasOne("user_id", "PhalconRest\Models\Users", "id", array(
-            'alias' => 'Users'
-        ));
-
-        ....
-    }
-}
-```
