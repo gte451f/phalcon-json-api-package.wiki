@@ -20,3 +20,68 @@ A hook is provided where you may specify a list of fields to block statically or
         ]);
     }
 ```
+
+
+### Parent Tables
+A unique feature of the API is to automatically merge in columns from a parent table for display on an endpoint.  This has the advantage of reducing boilerplate code that is commonly needed to support these types of relationships.  Imaging a User table that acts as a parent to an Employee table.  You may want to hide the User table from API consumers and instead present the Employee table with all related columns merged into the Employee end point.
+
+Consider the following table structure:
+
+```
+--------------                ------------
+| users       |               | employees|
+--------------                ------------
+|id           |-||----------< |user_id   |
+|first_name   |               |title     |  
+|last_name    |               |salary    |
+--------------                ------------
+```
+
+You can show the Employees endpoint with all fields from BOTH tables:
+```javascript
+{
+    "employees": 
+[
+    {
+        "id": "768",
+        "first_name": "Big",
+        "last_name": "Boss",
+        "salary": "100",
+        "title": "Director"
+    }
+],
+"meta": 
+    {}
+}
+
+```
+
+
+With the following code snippit in your model:
+
+```php
+    //app/models/Employees.php
+    /**
+     * this model's parent model
+     */
+    public static $parentModel = 'Users';
+
+    /**
+     * define custom model relationship
+     */
+    public function initialize()
+    {
+        parent::initialize();
+        $this->hasOne("user_id", "PhalconRest\Models\Users", "id", array(
+            'alias' => 'Users'
+        ));
+    }
+
+    //hide user_id in favor of parent id
+    public function loadBlockColumns()
+    {
+        $this->setBlockColumns([
+            'user_id'
+        ]);
+    }
+```
