@@ -85,3 +85,5 @@ With the following code snippit in your model:
         ]);
     }
 ```
+
+Parent tables should automatically deal with CRUD operations on the parent and child tables.  Now you can hide the parent end point and only deal with the child!.
