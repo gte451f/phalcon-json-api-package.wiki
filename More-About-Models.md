@@ -92,4 +92,4 @@ Parent tables should automatically deal with CRUD operations on the parent and c
 
 Phalcon's ORM provides a number of ways to relate models to each other.  The API will provides built in behavior to express these relationships on the API with little or now coding.  For example, if a model has a **hasMany** or **belongsTo** relationship defined, then the corresponding endpoint will auto side load related records is requested via the WITH query param.  
 
-A **hasOne** relationship will automatically merge the related table's fields into the end point record.  This is much like the Parent feature described above but without the automatic data writing provided by the Parent feature.
+A **hasOne** relationship will automatically merge the related table's fields into the end point record.  This is much like the Parent feature described above but without the automatic data writing provided by the Parent feature.  This behavior is also helpful when an endpoint needs to represent multiple tables as a single record w/o resorting to SQL trickery like views.
