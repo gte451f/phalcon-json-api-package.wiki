@@ -56,3 +56,6 @@ User comparison operators such as > or <.  Possible supported operators are:
 
 These characters should be URL encoded as described [here](http://www.w3schools.com/tags/ref_urlencode.asp).  
 ie. /v1/users?age=<21 becomes /v1/users?age=%3C21
+
+### /v1/users/?last_name=Watson||Watkins&count
+The API allows to return only the meta data of a request to get only counters instead of the full response, this is achieved by adding the parameter count to the query string.
