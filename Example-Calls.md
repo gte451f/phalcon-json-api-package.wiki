@@ -24,24 +24,24 @@ Show the first 5 user records.
 Show the 2nd 5 user records.  
 **(Aliases: page)**
 
-### /v1/users/??sort=last_name
-Sort the resulting records by any value known to that table or tables related by a hasOne relationship.  Default is to sort in descending order.  To sort in ascending order, prefix the field name with a dash. ie. /v1/users/??sort=-last_name
+### /v1/users/?sort=last_name
+Sort the resulting records by any value known to that table or tables related by a hasOne relationship.  Default is to sort in descending order.  To sort in ascending order, prefix the field name with a dash. ie. /v1/users/?sort=-last_name
 **(Aliases: sort_field, sortField)**
 
 ### /v1/users/?last_name=Watson
-Show only records that contain a last_name value of jenkins. Searches are performed by the underlying SQL database.  Depending on the character encoding of the database and table, searches may be case sensitive or not.
+Show only records that contain a last_name value of "Watson". Searches are performed by the underlying SQL database.  Depending on the character encoding of the database and table, searches may be case sensitive or not.
 
 ### /v1/users?last_name=Watkins&first_name=Sean
 The API supports filtering by multiple fields and treats each additional filter as an AND when searching.
 
 ### /v1/users/?last_name=wat*
-A wildcard filters records to only include those with a last_name that begins with "j".  Several variations on this are builtin such as last_name=*wat* or last_name=*wat.
+A wildcard filters records to only include those with a last_name that begins with "wat".  Several variations on this are builtin such as last_name=*wat* or last_name=*wat.
 
 ### /v1/users/?last_name=Watson||Watkins
 Search for multiple values in the same field by concatenating search values with a double pipe as in...||.
 
 ### /v1/users?with=addresses
-Side load related tables.  The API supports side loading one or more specific tables seperated by commas.  
+Side load related tables.  The API supports side loading one or more specific tables separated by commas.  
 
 Since each end point can be configured to auto sideload some or all related tables.  The API will sideload all tables with the value **"all"** and will not sideload any tables with the value **"none"**.
 
@@ -58,4 +58,4 @@ These characters should be URL encoded as described [here](http://www.w3schools.
 ie. /v1/users?age=<21 becomes /v1/users?age=%3C21
 
 ### /v1/users/?last_name=Watson||Watkins&count
-The API allows to return only the meta data of a request to get only counters instead of the full response, this is achieved by adding the parameter count to the query string.
+The API allows to return only the meta data of a request to get only counters instead of the full response. This is achieved by adding the parameter count to the query string.
