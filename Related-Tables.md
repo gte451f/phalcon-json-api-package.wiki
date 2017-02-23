@@ -22,7 +22,7 @@ class Users extends \PhalconRest\API\BaseModel
 }
 ```
 
-One mode, Users has a one-to-many relationship with addresses based on the user_id foreign key.  This relationship can be used to side load a given users related addresses.  You as the developer can the API to always side related data requests or leave it up to the client application.
+One model, Users has a one-to-many relationship with Addresses based on the user_id foreign key.  This relationship can be used to side load a given Users related Address records.  You as the developer can configure your API to always side related data requests or leave it up to the client application.
 
 ### Force side loading
 To for an end point to always or never side load records from a particular relationship, configure your Entity's searchHelper in a special hook called configureSearchHelper.
