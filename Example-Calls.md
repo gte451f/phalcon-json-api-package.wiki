@@ -21,7 +21,7 @@ Show the first 5 user records.
 **(Aliases: per_page, perPage)**
 
 ### /v1/users/?limit=5&offset=2
-Show the 2nd 5 user records.  
+Show the 2nd group of 5 records.  Useful for displaying paginated result sets.
 **(Aliases: page)**
 
 ### /v1/users/?sort=last_name
