@@ -15,6 +15,10 @@ A hook is provided where you may specify a list of fields to block statically or
      */
     public function loadBlockColumns()
     {
+        //helpful since the parent auto loads a Parent Model's block columns as well
+        parent::loadBlockColumns();
+
+        // add this column to the existing list
         $this->setBlockColumns([
             'user_id'
         ]);
