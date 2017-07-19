@@ -25,8 +25,9 @@ Show the 2nd group of 5 records.  Useful for displaying paginated result sets.
 **(Aliases: page)**
 
 ### /v1/users/?sort=last_name
-Sort the resulting records by any value known to that table or tables related by a hasOne relationship.  Default is to sort in descending order.  To sort in ascending order, prefix the field name with a dash. ie. /v1/users/?sort=-last_name
+Sort the resulting records by any value known to that table or tables related by a hasOne relationship.  Default is to sort in descending order.  To sort in ascending order, prefix the field name with a dash. ie. /v1/users/?sort=-last_name.  To sort by multiple fields, separate each field by a comma.  ie. /v1/users?sort=-last_name,+first_name
 **(Aliases: sort_field, sortField)**
+
 
 ### /v1/users/?last_name=Watson
 Show only records that contain a last_name value of "Watson". Searches are performed by the underlying SQL database.  Depending on the character encoding of the database and table, searches may be case sensitive or not.
