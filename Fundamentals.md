@@ -1,6 +1,6 @@
 # The Fundamentals
 
-## Within the context of the API, please describe the fundamental building blokcs of the API
+## Within the context of the API, please describe the fundamental building blocks of the API
 
 ### What is an API End Point ?
 And end point in the API represents a resource which client applications can perform actions on.  Each end point can support any number of defined RESTish verbs like POST, GET etc. The minimum set of files an end point requires is a Controller, Model, Entity and Route.  An end point is nearly always backed by a database table and the API only support SQL based persistence layers supported by Phalcon.
