@@ -3,7 +3,7 @@ Landing in Version three of the API is full support for a serialization layer in
 ## JSON API
 This is the preferred serializer and the newest addition to the api.  You can enable this serialize by setting this value in your config.
 ```
-
+outputFormat='JsonApi'
 ```
 
 
@@ -12,5 +12,6 @@ The 2nd serializer is indirectly based on the [Ruby Project](https://github.com/
 
 You can enable this serialize by setting this value in your config.
 ```
+outputFormat='ActiveModel'
 
 ```
