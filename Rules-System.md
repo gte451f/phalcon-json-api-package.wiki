@@ -15,3 +15,13 @@ Operation on the SearchHelper using syntax very similar to Query params filters
 
 ### Query Rule
 Operate on QueryBuilder to enforce more complicated PHQL based rules
+
+
+### API Rule Support
+Event | Deny | Filter | Query
+--- | --- | --- | ---
+GET | Y | Y | Y
+Side Loading | - | - | Y
+Add Event | Y | N | N
+
+
