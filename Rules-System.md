@@ -7,11 +7,11 @@ The rules are applied in a variety of circumstances:
 
 
 Rule Types and they they are applied:
-Deny Rule
+### Deny Rule
 Operate in Controllers to enforce broad deny conditions
 
-Filter Rule
+### Filter Rule
 Operation on the SearchHelper using syntax very similar to Query params filters
 
-Query Rule
+### Query Rule
 Operate on QueryBuilder to enforce more complicated PHQL based rules
