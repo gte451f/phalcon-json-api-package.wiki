@@ -22,6 +22,8 @@ Event | Deny | Filter | Query
 --- | --- | --- | ---
 GET | Y | Y | Y
 Side Loading | - | - | Y
-Add Event | Y | N | N
+POST | - | - | -
+Delete | - | - | -
+PUT/PATCH | - | - | -
 
 
