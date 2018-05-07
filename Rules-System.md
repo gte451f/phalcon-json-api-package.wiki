@@ -21,7 +21,7 @@ Operate on QueryBuilder to enforce more complicated PHQL based rules
 Event | Deny | Filter | Query
 --- | --- | --- | ---
 GET | Y | Y | Y
-Side Loading | - | - | Y
+Side Loading | - | Y | Y
 POST | - | - | -
 Delete | - | - | -
 PUT/PATCH | - | - | -
