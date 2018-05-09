@@ -3,6 +3,11 @@ The API contains a sub system designed to make it easier to  apply consistent ap
 ### Compared to Validation
 Rules should not be confused with validation.  Where validation is only concerned with pre-write operations and focuses on fine grained control of end point fields, Rules are _primarily_ concerned with READ operations though they do come into place in _a few_ write situations.  Still, Rules do not apply to specific field but rather high level allow/disallow access to entire records or end points.
 
+### When are Rules defined?
+
+
+
+
 ### How and When are Rules are applied?
 - Allow/Deny Access to an Endpoint entirely
 - Enforce simple and complicated filter rules when an end point is loaded or **side loaded**
@@ -41,4 +46,17 @@ POST | Controller->onConstruct | N/A | N/A
 Delete | Controller->onConstruct | ? | ?
 PUT/PATCH | Controller->onConstruct | ? | ?
 
+
+
+### Example Rules
+
+*Basic Filter Rule*
+`$ruleStore->addFilterRule('id', '45040', '<');`
+
+*Related Field Rule*
+```
+$ruleStore->addFilterRule('invoice_groups:name', 'New Default');
+// how bout OR filters?
+$this->ruleStore->addFilterRule('invoice_groups:name', 'New Default||Default');
+```
 
