@@ -1,0 +1,33 @@
+The API contains a sub system designed to make it easier to  apply consistent api-wide business rules for working with end points.  The core concept behind the rules system is to define rules for each Model and allow/deny CRUD operations.  
+
+### Compared to Validation
+Rules should not be confused with validation.  Where validation is only concerned with pre-write operations and focuses on fine grained control of end point fields, Rules are _primarily_ concerned with READ operations though they do come into place in _a few_ write situations.  Still, Rules do not apply to specific field but rather high level allow/disallow access to entire records or end points.
+
+### How and When are Rules are applied?
+- Allow/Deny Access to an Endpoint entirely
+- Enforce simple and complicated filter rules when an end point is loaded or **side loaded**
+- Apply rules in Create/Read/Update/Delete actions
+
+### Rule Types
+### Deny Rule
+Operate in Controllers to enforce broad deny conditions to an end point or individual records.
+
+### Filter Rule
+Operation on the SearchHelper using syntax very similar to Query params filters. These are applied to core PHQL queries as are generally perform faster than after-query rules.
+
+
+### Query Rule
+Operate on QueryBuilder to enforce more complicated PHQL based rules.  These are applied to core PHQL queries as are generally perform faster than after-query rules.
+
+
+### When are Business Rules applied?
+Event | Deny | Filter | Query |
+--- | --- | --- | ---
+GET Many | Y | Y | Y
+Get 1 | Y | Y | Y
+Side Loading | - | Y | Y
+POST | - | N/A | N/A
+Delete | - | - | -
+PUT/PATCH | - | - | -
+
+
