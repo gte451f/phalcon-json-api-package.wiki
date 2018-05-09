@@ -3,6 +3,20 @@ The API contains a sub system designed to make it easier to  apply consistent ap
 ### Compared to Validation
 Rules should not be confused with validation.  Where validation is only concerned with pre-write operations and focuses on fine grained control of end point fields, Rules are _primarily_ concerned with READ operations though they do come into place in _a few_ write situations.  Still, Rules do not apply to specific field but rather high level allow/disallow access to entire records or end points.
 
+### How are Rules stored & accessed?
+The API generates a RuleList accessible as a Shared Service in Phalcon.  
+Consider this example where a RuleStore is added to the RuleList:
+```php
+// BaseModel->initialize()
+// get the shared RuleList and add a RuleStore for this model
+$ruleList = $this->getDI()->get('ruleList');
+$ruleList->update($this->getModelName(), $this->configureRuleStore(new \PhalconRest\Rules\Store($this)));
+```
+A RuleStore is named after it's associated Model and stored in a simple associate array.
+*Note* Th intentional coupling between the RuleStore and a particular model.  This approach rules out custom end points that are not backed by a traditional Controller->Entity->Model approach.  This is because many rules are implemented as specific PHQL or query param rules which are applied to defined models.
+
+
+
 ### When are Rules defined?
 
 
