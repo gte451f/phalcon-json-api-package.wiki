@@ -60,7 +60,7 @@ GET | `Controller->onConstruct` | `Entity->configureSearchHelper` | `Entity->run
 Side Loading | - | `Entity->processRelationRules` | `Entity->processRelationRules`
 POST | `Controller->onConstruct` | N/A | N/A
 Delete | `Controller->onConstruct` | ? | ?
-PUT/PATCH | `Controller->onConstruct` | ? | ?
+PUT/PATCH | `Controller->onConstruct` | N/A | N/A
 
 
 
