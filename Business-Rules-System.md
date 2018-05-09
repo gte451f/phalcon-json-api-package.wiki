@@ -24,10 +24,10 @@ Operate on QueryBuilder to enforce more complicated PHQL based rules.  These are
 Event | Deny | Filter | Query |
 --- | --- | --- | ---
 GET Many | Y | Y | Y
-Get 1 | Y | Y | Y
+Get 1 | ? | ? | ?
 Side Loading | - | Y | Y
 POST | - | N/A | N/A
-Delete | - | - | -
-PUT/PATCH | - | - | -
+Delete | ? | ? | ?
+PUT/PATCH | ? | ? | ?
 
 
