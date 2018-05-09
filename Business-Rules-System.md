@@ -20,14 +20,25 @@ Operation on the SearchHelper using syntax very similar to Query params filters.
 Operate on QueryBuilder to enforce more complicated PHQL based rules.  These are applied to core PHQL queries as are generally perform faster than after-query rules.
 
 
-### When are Business Rules applied?
+### WHEN are Business Rules applied?
 Event | Deny | Filter | Query |
 --- | --- | --- | ---
 GET Many | Y | Y | Y
 Get 1 | ? | ? | ?
+Side Loading | ? | Y | Y
+POST | Y | N/A | N/A
+Delete | Y | ? | ?
+PUT/PATCH | Y | ? | ?
+
+
+### HOW are Business Rules applied?
+Event | Deny | Filter | Query |
+--- | --- | --- | ---
+GET Many | Controller->onConstruct | Y | Y
+Get 1 | Controller->onConstruct | ? | ?
 Side Loading | - | Y | Y
-POST | - | N/A | N/A
-Delete | ? | ? | ?
-PUT/PATCH | ? | ? | ?
+POST | Controller->onConstruct | N/A | N/A
+Delete | Controller->onConstruct | ? | ?
+PUT/PATCH | Controller->onConstruct | ? | ?
 
 
