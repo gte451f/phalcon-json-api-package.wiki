@@ -77,3 +77,16 @@ $ruleStore->addFilterRule('invoice_groups:name', 'New Default');
 $this->ruleStore->addFilterRule('invoice_groups:name', 'New Default||Default');
 ```
 
+*Simple DenyRule*
+Since these rules can be applied selectively, you can run your own logic and only implement rules under some situations.
+```php
+// Determine User's Group Membership and Block
+if(!$user->hasGroup('MYGROUP'){
+$ruleStore->addDenyRule(DELETERULES + CREATERULES);
+}
+```
+
+*Basic QueryRule*
+```php
+
+```
