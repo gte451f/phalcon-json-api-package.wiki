@@ -63,21 +63,19 @@ PUT/PATCH | Controller->onConstruct | ? | ?
 
 
 ### Example Rules
-
-*Basic Filter Rule*
+*Basic Filter Rule*  
 ```php
 $ruleStore->addFilterRule('id', '45040', '<');
 ```
 
-*Related Field Rule*
-
+*Related Field Rule*  
 ```php
 $ruleStore->addFilterRule('invoice_groups:name', 'New Default');
 // how bout OR filters?
 $this->ruleStore->addFilterRule('invoice_groups:name', 'New Default||Default');
 ```
 
-*Simple DenyRule*
+*Simple DenyRule*  
 Since these rules can be applied selectively, you can run your own logic and only implement rules under some situations.
 ```php
 // Determine User's Group Membership and Block
