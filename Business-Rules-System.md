@@ -53,8 +53,7 @@ PUT/PATCH | Y | ? | ?
 ### HOW are Business Rules applied?
 Event | Deny | Filter | Query |
 --- | --- | --- | ---
-GET Many | Controller->onConstruct | Entity->configureSearchHelper | Entity->runSearch
-Get 1 | Controller->onConstruct | Entity->configureSearchHelper | Entity->runSearch
+GET | ```Controller->onConstruct``` | `Entity->configureSearchHelper` | `Entity->runSearch`
 Side Loading | - | Entity->processRelationRules | Entity->processRelationRules
 POST | Controller->onConstruct | N/A | N/A
 Delete | Controller->onConstruct | ? | ?
