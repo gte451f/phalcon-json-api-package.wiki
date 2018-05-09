@@ -32,7 +32,10 @@ Since the RuleList is access as a shared service, it can be loaded just about an
 Operate in Controllers to enforce broad deny conditions to an end point or individual records.
 
 ### Filter Rule
-Operation on the SearchHelper using syntax very similar to Query params filters. These are applied to core PHQL queries as are generally perform faster than after-query rules.
+Operation on the SearchHelper using syntax very similar to Query params filters. These are applied to core PHQL queries as are generally perform faster than after-query rules.  This filter is designed to use the same syntax as those defined in 
+[Example Calls](https://github.com/gte451f/phalcon-json-api-package/wiki/Example-Calls)
+and 
+[Advanced Filtering](https://github.com/gte451f/phalcon-json-api-package/wiki/Advanced-Filtering)
 
 
 ### Query Rule
