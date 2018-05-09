@@ -18,7 +18,7 @@ A RuleStore is named after it's associated Model and stored in a simple associat
 
 
 ### When are Rules defined?
-
+Since the RuleList is access as a shared service, it can be loaded just about anywhere in your code.  Best practice is to define rules in one place, namely your Models.
 
 
 
