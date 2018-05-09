@@ -36,7 +36,7 @@ Event | Deny | Filter | Query |
 --- | --- | --- | ---
 GET Many | Controller->onConstruct | Entity->configureSearchHelper | Entity->runSearch
 Get 1 | Controller->onConstruct | Entity->configureSearchHelper | Entity->runSearch
-Side Loading | - | Y | Y
+Side Loading | - | Entity->processRelationRules | Entity->processRelationRules
 POST | Controller->onConstruct | N/A | N/A
 Delete | Controller->onConstruct | ? | ?
 PUT/PATCH | Controller->onConstruct | ? | ?
