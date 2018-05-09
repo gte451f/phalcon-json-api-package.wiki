@@ -51,12 +51,13 @@ PUT/PATCH | Controller->onConstruct | ? | ?
 ### Example Rules
 
 *Basic Filter Rule*
-
-`$ruleStore->addFilterRule('id', '45040', '<');`
+```php
+$ruleStore->addFilterRule('id', '45040', '<');
+```
 
 *Related Field Rule*
 
-```
+```php
 $ruleStore->addFilterRule('invoice_groups:name', 'New Default');
 // how bout OR filters?
 $this->ruleStore->addFilterRule('invoice_groups:name', 'New Default||Default');
