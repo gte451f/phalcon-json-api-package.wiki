@@ -3,6 +3,8 @@ The API contains a sub system designed to make it easier to  apply consistent ap
 ### Compared to Validation
 Rules should not be confused with validation.  Where validation is only concerned with pre-write operations and focuses on fine grained control of end point fields, Rules are _primarily_ concerned with READ operations though they do come into place in _a few_ write situations.  Still, Rules do not apply to specific field but rather high level allow/disallow access to entire records or end points.
 
+Additionally, Rules do not enforce proactive business logic.  _ie.  Do some other thing when saving a record._  The Business Rules system will only block/allow CRUD operations or filter results sets.
+
 ### How are Rules stored & accessed?
 The API generates a RuleList accessible as a Shared Service in Phalcon.  
 Consider this example where a RuleStore is added to the RuleList:
