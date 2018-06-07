@@ -43,16 +43,18 @@ and
 ### Query Rule
 Operate on QueryBuilder to enforce more complicated PHQL based rules.  These are applied to core PHQL queries as are generally perform faster than after-query rules.
 
+### Model Callback Rule
+This is a special kind of rule which allows the developer to register a closure to be processed later when Add/Edit logic is submitted to the api.  This is mainly used for cases where the allow/deny rule depends on the actual data posted in that particular request and thus can't be evaluated right away.
 
 ### WHEN are Business Rules applied?
-Event | Deny | Filter | Query |
+Event | Deny | Filter | Query | ModelCallback |
 --- | --- | --- | ---
-GET Many | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-Get 1 | :question: | :question: | :question:
-Side Loading | :question: | :heavy_check_mark: | :heavy_check_mark:
-POST | :heavy_check_mark: | N/A | N/A
-Delete | :heavy_check_mark: | :question: | :question:
-PUT/PATCH | :heavy_check_mark: | :question: | :question:
+GET Many | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | N/A
+Get 1 | :question: | :question: | :question: | N/A
+Side Loading | :question: | :heavy_check_mark: | :heavy_check_mark: | N/A
+POST | :heavy_check_mark: | N/A | N/A | :question:
+Delete | :heavy_check_mark: | :question: | :question:| :question:
+PUT/PATCH | :heavy_check_mark: | :question: | :question:| :question:
 
 
 ### HOW are Business Rules applied?
