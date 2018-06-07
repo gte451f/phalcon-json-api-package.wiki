@@ -48,7 +48,7 @@ This is a special kind of rule which allows the developer to register a closure 
 
 ### WHEN are Business Rules applied?
 Event | Deny | Filter | Query | ModelCallback |
---- | --- | --- | ---
+--- | --- | --- | --- | ---
 GET Many | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | N/A
 Get 1 | :question: | :question: | :question: | N/A
 Side Loading | :question: | :heavy_check_mark: | :heavy_check_mark: | N/A
